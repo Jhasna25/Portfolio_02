@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Open Sans", sans-serif;
+    background: linear-gradient(to left, rgb(225,225,225), rgb(246, 154, 56));
+}
+
+/* Header Starts */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 15px;
+}
+
+.logo{
+    font-size: 33px;
+    margin-left: 10px;
+    padding: 5px 10px;
+    color: #f4f4f4;
+    font-weight: bolder;
+}
+
+.logo span{
+    color: rgb(109, 67, 0);
+    text-shadow: 0 0 10px rgb(109, 67, 0);
+}
+
+
+.navigation-1 ul{
+    display: flex;
+    justify-content: space-between;
+}
+
+.navigation-1 li{
+    list-style: none;
+    margin-right: 50px;
+}
+
+.navigation-1 a{
+    color: #747474;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navigation-1 a:hover{
+    text-decoration: underline;
+    color: #121212;
+}
+
+.navigation-2{
+    margin-right: 5px;
+}
+
+span{
+    color: #747474;
+    margin-right: 20px;
+}
+
+span:hover{
+    color: #121212;
+    cursor: pointer;
+}
+
+/* Header Ends */
+
+/* Main Content Starts */
+
+.main-content{
+    height: 100%;
+    width: 90%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 80px 50px;
+    padding: 10px;
+    text-align: center;
+}
+
+.content-left{
+    height: 100%;
+    width: 60%;
+    padding: 22px 18px;
+    background-color: rgb(223, 181, 126);
+    box-shadow: 0 17px 10px rgba(0, 0, 0, 0.174);
+}
+
+.content-left h2{
+    font-size: 2.2em;
+    font-weight: 700;
+    margin-bottom: 0.9em;
+}
+
+.content-left h2 span{
+    color: rgb(109, 67, 0);
+    text-shadow: 0 0 10px rgb(109, 67, 0);
+}
+
+.content-left h3{
+    font-size: 1.5em;
+    font-weight: 500;
+    margin-bottom: 0.5em;
+}
+
+.content-left h3 span{
+    color: rgb(109, 67, 0);
+    text-shadow: 0 0 10px rgb(109, 67, 0);
+}
+
+.content-left p{
+    font-size: 0.9em;
+    font-weight: 200;
+}
+
+.social-links img{
+    height: 2.5em;
+    width: 2.5em;
+    border-radius: 50%;
+    margin-right: 0.7em;
+    margin-top: 1.3em;
+}
+
+.content-right{
+    margin-left: 15em;
+}
+
+.content-right .image{
+    height: 480px;
+    width: 400px;
+    border-radius: 50%;
+    box-shadow:  0 17px 10px rgba(0, 0, 0, 0.5);
+}
+/* main content ends */
+
+/* footer */
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3em;
+}
+
+footer p{
+    font-size: 0.9em;
+    font-weight: 400;
+    margin-right: 1em;
+}
+
+footer a{
+    font-size: 0.9em;
+    font-weight: 400;
+    margin-right: 1em;
+}
+/* footer ends */
